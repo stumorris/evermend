@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!-- Evermend website: home page. Author and owner: Stuart MORRIS ("Noesis"). Version 1.0.0, 2026-12-13. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evermend: continuous improvement in Google Sheets</title>
+<meta name="claude:search" content="The home page of Evermend, a continuous improvement add-on for Google Sheets. It explains daily boards, problem solving, audits, projects and savings, how to install it, how data stays in the customer's Google account, and the free trial. A dark ink hero with a product screenshot, then white feature sections; a software landing page.">
+<meta name="description" content="Evermend turns a Google Sheet into a complete continuous improvement system: daily boards, problem solving, checklists, projects and savings. 30-day free trial.">
+<meta name="author" content="Stuart MORRIS (Noesis)">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero{background:var(--ink);color:#fff;padding:64px 0 0;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+.hero p.lead{font-size:20px;color:#d5dee1;max-width:34em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 18px}
+.hero .small{font-size:14px;color:#9fb0b6}
+.hero .shot{align-self:end;border-radius:14px 14px 0 0;overflow:hidden;box-shadow:0 -10px 60px rgba(0,0,0,.35);border:6px solid #23363e;border-bottom:0;background:#23363e}
+.hero .shot .bar{display:flex;gap:6px;padding:8px 10px}
+.hero .shot .bar i{width:10px;height:10px;border-radius:50%;background:#4a5e66}
+.tag{display:inline-flex;gap:8px;align-items:center;font-weight:600;font-size:15px;color:#d5dee1;margin-bottom:18px}
+.tag b{width:12px;height:12px;border-radius:3px;background:var(--green);display:inline-block}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero{padding-top:44px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Evermend home"><img src="assets/logo.svg" alt="Evermend" width="187" height="20"></a>
+  <nav aria-label="Main">
+    <a href="#features" class="hide-s">Features</a><a href="#how" class="hide-s">How it works</a><a href="#data" class="hide-s">Your data</a><a href="#pricing">Pricing</a><a href="support.html">Support</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div style="padding-bottom:56px">
+      <div class="tag"><b></b>A Google Sheets add-on</div>
+      <h1>Continuous improvement that runs in Google Sheets.</h1>
+      <p class="lead">Daily boards, problem solving, audits, projects and savings for the whole team, inside a workbook your company already owns. Find it. Fix it. Prove it.</p>
+      <div class="acts"><a class="btn go" href="#get">Start a 30-day free trial</a><a class="btn line" href="#features">See what it does</a></div>
+      <p class="small">No new logins. No data leaves your Google account. Works on phones without an app.</p>
+    </div>
+    <figure class="shot" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <img src="assets/board.jpg" alt="The Evermend daily board: safety, quality, delivery, cost and people for today, with actions and owners" width="1600" height="1000"></figure>
+  </div>
+</section>
+
+<style>
+.proof{border-bottom:1px solid var(--line)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-top:28px;padding-bottom:28px}
+.proof div{font-size:15px;color:var(--ink2)}
+.proof b{display:block;font-size:20px;color:var(--ink)}
+@media(max-width:760px){.proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="proof" aria-label="At a glance"><div class="wrap">
+  <div><b>Your workbook</b>All records stay in your own Google Sheet</div>
+  <div><b>Every team</b>One licence per site, with as many users as you like</div>
+  <div><b>Any phone</b>QR posters for the shop floor, no app to install</div>
+  <div><b>30 days free</b>Try it on your own data before you pay</div>
+</div></section>
+
+<style>
+.features{padding:80px 0}
+.features .intro{max-width:720px;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--plane);border-radius:14px;padding:24px}
+.card .sq{width:14px;height:14px;border-radius:4px;background:var(--green);margin-bottom:14px}
+.card .sq.a{background:var(--amber)}
+.card p{margin:0;color:var(--ink2);font-size:16px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="features" id="features"><div class="wrap">
+  <div class="intro"><h2>Everything a lean site needs, in one place.</h2>
+  <p class="muted">Evermend replaces the whiteboards, paper audits and scattered spreadsheets with one system your team already knows how to open.</p></div>
+  <div class="grid" id="feature-grid"></div>
+</div></section>
+
+<style>
+.gallery{background:var(--plane);padding:72px 0}
+.gallery .rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;max-width:1240px;margin:0 auto;scrollbar-width:thin}
+.gallery figure{flex:0 0 min(78%,760px);scroll-snap-align:center;margin:0}
+.gallery img{border-radius:12px;border:1px solid var(--line);background:#fff}
+.gallery figcaption{font-size:15px;color:var(--ink2);padding-top:10px}
+.gallery .ctl{display:flex;gap:10px;justify-content:flex-end}
+.gallery .ctl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+.gallery .head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+</style>
+<section class="gallery" aria-label="Screens from Evermend">
+  <div class="wrap head"><h2 style="margin:0">See it working</h2><div class="ctl"><button type="button" id="prev" aria-label="Previous screen">‹</button><button type="button" id="next" aria-label="Next screen">›</button></div></div>
+  <div class="rail" id="rail" tabindex="0"></div>
+</section>
+
+<style>
+.how{padding:80px 0}
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps li{border-top:4px solid var(--green);padding-top:16px;counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-weight:800;font-size:28px;color:var(--green-ink)}
+.steps p{color:var(--ink2);font-size:16px;margin:0}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how" id="how"><div class="wrap">
+  <h2>Up and running in an afternoon.</h2>
+  <ol class="steps">
+    <li><h3>Install the add-on</h3><p>From the Google Workspace Marketplace, into any Google Sheet. Your company does not need Google Workspace: a Google account made with a work email is enough.</p></li>
+    <li><h3>Run Start here</h3><p>Evermend builds its tabs, asks a few questions about your site and areas, and can load sample data so you can explore first.</p></li>
+    <li><h3>Bring the team in</h3><p>Share the workbook with your people and set their roles. Print QR posters so anyone on the floor can report a problem or call for help from a phone.</p></li>
+    <li><h3>Hold the daily meeting</h3><p>Open the board, work through the agenda with the timer, raise actions and escalate what needs help. Every miss gets an owner.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.data{background:var(--teal);color:#fff;padding:80px 0}
+.data .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.data p{color:#d8e5ea}
+.data ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.data li{background:rgba(255,255,255,.08);border-radius:12px;padding:16px 18px}
+.data li b{display:block;color:#fff}
+.data a{color:#fff}
+@media(max-width:860px){.data .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="data" id="data"><div class="wrap">
+  <div><h2>Your data stays yours.</h2>
+  <p>Evermend keeps every record in a Google Sheet that belongs to your company, in your Google account. The maker never receives your records and cannot see them unless you choose to share the workbook.</p>
+  <p>Connections to Slack, Teams, Shopify, Unleashed or an AI coach are off until an Admin turns them on.</p>
+  <p><a href="privacy.html">Read the privacy statement</a></p></div>
+  <ul>
+    <li><b>No copies on our servers</b>The only thing Evermend sends us is a licence check: the key, the workbook ID, the version and your email domain.</li>
+    <li><b>Roles on the People tab</b>Each person sees and changes only what their role allows. Locked tabs stay locked.</li>
+    <li><b>Photos cleaned before saving</b>Location and other hidden details are removed from every photo.</li>
+    <li><b>You can leave any time</b>Remove the add-on and your workbook and its data stay exactly where they are.</li>
+  </ul>
+</div></section>
+
+<style>
+.pricing{padding:80px 0}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:28px}
+.price .box{border:2px solid var(--line);border-radius:16px;padding:28px}
+.price .box.main{border-color:var(--green)}
+.price .big{font-size:40px;font-weight:800;line-height:1;margin:6px 0 12px}
+.price ul{padding-left:20px;margin:0 0 20px;color:var(--ink2)}
+@media(max-width:760px){.price{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pricing" id="pricing"><div class="wrap">
+  <h2>Simple pricing, per site.</h2>
+  <p class="muted" style="max-width:640px">Pay for each site that runs Evermend, not for each person. Everyone at the site can use it.</p>
+  <div class="price">
+    <div class="box main" id="get"><h3>Free trial</h3><div class="big">30 days</div>
+      <ul><li>Every feature, no card needed</li><li>Use your own data or the sample site</li><li>Keep everything you enter if you go on to buy</li></ul>
+      <p style="margin-bottom:6px"><b>To start:</b> open a Google Sheet, choose <b>Extensions › Add-ons › Get add-ons</b> and search for Evermend.</p>
+    </div>
+    <div class="box"><h3>Site licence</h3><div class="big">Per site</div>
+      <ul><li>Unlimited users at the site</li><li>All updates included, delivered automatically</li><li>Email support on UK working days</li><li>Help setting up your boards and areas, if you want it</li></ul>
+      <a class="btn go" id="quote" href="mailto:stumorris78@gmail.com?subject=Evermend%20quote">Ask for a quote</a>
+      <p class="small muted" style="margin-top:10px;font-size:14px">Or email stumorris78@gmail.com</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.faq{background:var(--plane);padding:80px 0}
+.faq details{background:#fff;border-radius:12px;padding:4px 20px;margin-bottom:10px;max-width:860px}
+.faq summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+.faq details p{color:var(--ink2)}
+</style>
+<section class="faq" id="faq"><div class="wrap">
+  <h2>Questions people ask</h2>
+  <div id="faq-list"></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div><img src="assets/logo-dark.svg" alt="Evermend" width="168" height="18"><p>Continuous improvement in Google Sheets. Made in the United Kingdom by Stuart Morris, trading as Evermend.</p></div>
+  <div><h3>Product</h3><a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a></div>
+  <div><h3>Help and legal</h3><a href="support.html">Support</a><a href="privacy.html">Privacy statement</a><a href="terms.html">Terms of service</a></div>
+  <p class="small">© 2026 Stuart Morris, trading as Evermend. Google Sheets and Google Workspace are trademarks of Google LLC.</p>
+</div></footer>
+
+<script>
+{
+  const FEATURES = [
+    ['Daily boards', 'Safety, quality, delivery, cost and people for each area, with today’s misses, actions and owners on one screen.'],
+    ['Month letters', 'The SQCDP letters fill in day by day: green on target, amber close, red missed. A whole month at a glance.', 'a'],
+    ['Tiered meetings', 'Team, department and site boards linked together. Escalate an issue up, and the answer comes back down.'],
+    ['Problem solving', '5 Whys, fishbone and 8D reports, with proof the fix works before a problem can close.'],
+    ['Projects and savings', 'Stage gates with sign-off, and savings counted only once finance agrees.'],
+    ['Checklists and audits', 'Layered audits, leader standard work and safety walks. Every “No” raises an action.', 'a'],
+    ['Shop floor on a phone', 'Scan a QR poster to report a problem, share an idea or call for help. The team leader hears straight away.'],
+    ['Skills and training', 'A skills matrix that shows where cover is thin and warns before training runs out.'],
+    ['Lean tools', 'Control charts, Pareto, value stream maps, changeover studies, an X-matrix and an improvement library.']
+  ];
+  const SHOTS = [
+    ['board', 'The daily board for one area'],
+    ['month', 'Month letters: every square is a day'],
+    ['meet', 'The meeting view with its agenda timer'],
+    ['checkrun', 'Running a layered audit checklist'],
+    ['gates', 'Projects moving through stage gates'],
+    ['problem', 'A problem worked through to a proven fix']
+  ];
+  const FAQ = [
+    ['Do we need Google Workspace?', 'No. Each person needs a Google account, but it does not have to be Gmail: anyone can make a Google account with their work email address.'],
+    ['Do people need to install an app on their phones?', 'No. The web app opens in the phone’s browser. Scanning a QR poster takes people straight to the right page.'],
+    ['Where is our data kept?', 'In your own Google Sheet and a private folder in your Google Drive. Nothing is copied to Evermend’s systems.'],
+    ['What happens when the trial ends?', 'Everyone can still open the app and read everything, but nobody can add or change records until an Admin enters a licence key. Your data is never locked or deleted.'],
+    ['Can we connect our other systems?', 'Yes. Evermend can read Shopify, Unleashed, other Google Sheets, CSV links and your own APIs, and send alerts to Slack or Microsoft Teams.'],
+    ['How do updates work?', 'New versions reach every workbook automatically the next time it is opened. There is nothing to install.']
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+  document.getElementById('feature-grid').innerHTML = FEATURES.map(f => `<div class="card"><div class="sq ${f[2] || ''}"></div><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></div>`).join('');
+  document.getElementById('rail').innerHTML = SHOTS.map(s => `<figure><img src="assets/${s[0]}.jpg" alt="${esc(s[1])}" width="1600" height="1000" loading="lazy"><figcaption>${esc(s[1])}</figcaption></figure>`).join('');
+  document.getElementById('faq-list').innerHTML = FAQ.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join('');
+  const rail = document.getElementById('rail');
+  const step = dir => rail.scrollBy({ left: dir * rail.querySelector('figure').offsetWidth, behavior: 'smooth' });
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<!-- Evermend website: privacy.html. Author and owner: Stuart MORRIS ("Noesis"). Version 1.0.0, 2026-12-13. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy statement · Evermend</title>
+<meta name="claude:search" content="The privacy statement for Evermend, a Google Sheets add-on. It explains where records are kept, what is recorded about people, what is sent outside the customer's Google account, the licence check and the Google permissions. A plain legal page with tables.">
+<meta name="description" content="How Evermend handles personal information and Google user data.">
+<meta name="author" content="Stuart MORRIS (Noesis)">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Evermend home"><img src="assets/logo.svg" alt="Evermend" width="187" height="20"></a>
+  <nav aria-label="Main"><a href="index.html#features" class="hide-s">Features</a><a href="index.html#pricing">Pricing</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page" class="hide-s">Privacy</a><a href="terms.html" class="hide-s">Terms</a></nav>
+</div></header>
+<main>
+<section class="page-head"><div class="wrap"><h1>Privacy statement</h1><p>Version 1.6 · Last updated 13 December 2026</p></div></section>
+<article class="doc">
+<p>Evermend keeps its records in a Google Sheet that belongs to your company. Stuart Morris, who makes it, does not receive them and cannot see them unless you give him access.</p>
+<p>This statement explains what the software does with personal information. Your company decides how the information is used, so your own privacy notice applies to your staff as well.</p>
+<p class="note"><b>Google user data.</b> Evermend's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Evermend does not sell Google user data, use it for advertising, or use it to train AI models.</p>
+<h2>Where information is kept</h2>
+<table class="stack"><thead><tr><th>What</th><th>Where</th></tr></thead><tbody><tr><td>Records, names and email addresses</td><td>The Google Sheet, in your company's Google account</td></tr><tr><td>Photos</td><td>A private Google Drive folder called Evermend photos</td></tr><tr><td>Passwords and keys for connected services</td><td>Hidden settings attached to your workbook that only Evermend can read, not in any tab</td></tr><tr><td>Copies that make the app open faster</td><td>Google's short-term storage for the script, for up to 6 hours</td></tr></tbody></table>
+
+<h2>Who can see it</h2>
+<p>People with access to the Google Sheet can see everything in it. In the web app, people on the People tab can read the records, and their role decides what they can change. Only Admins and Leads can see the comparison of sites.</p>
+<h2>What is recorded about people</h2>
+<ul><li>Name, work email address, role and area.</li><li>Who raised, owns, changed or confirmed a record, and when.</li><li>Skill levels on the Skills tab, if your company uses it.</li><li>Attendance as numbers of people for each area. Individual absences are not recorded.</li><li>Photos that people add. They are re-saved first, which removes the location and other hidden details. People may still appear in them.</li></ul>
+<p>Notes are free text. Please do not type health details, customer names or anything else that does not need to be there.</p>
+<h2>What leaves your Google account, and only if you switch it on</h2>
+<p>Each of these is off until an Admin turns it on.</p>
+<table class="stack"><thead><tr><th>Feature</th><th>What is sent</th><th>To whom</th></tr></thead><tbody><tr><td>AI coach</td><td>The record being coached. Names on the People tab and email addresses are hidden first. Other names are not</td><td>Anthropic (Claude) or Google (Gemini), whichever you choose, using your own account with them</td></tr><tr><td>Slack and Teams alerts</td><td>Short messages that can include names, areas and record titles</td><td>Slack or Microsoft</td></tr><tr><td>Shopify, Unleashed and API feeds</td><td>A request for orders, stock or other records, with the key your Admin saved. No staff information</td><td>Shopify, Unleashed, or the system your Admin connects</td></tr></tbody></table>
+
+<p>Reminder and weekly emails are sent by Google from your own account to people on your People tab.</p>
+<h2>The licence check</h2>
+<p>About twice a day, Evermend sends its licence server the licence key, the workbook's ID, the Evermend version and the email domain of the workbook's owner (for example yourcompany.co.uk, not a full address). No records, names or other data from the workbook are sent. These details are kept in a private licence register to manage licences, for as long as you hold a licence and up to 2 years after.</p>
+<h2>Phone and web app</h2>
+<p>The web app opens your workbook as the person signed in, so it only works for people your company has shared the workbook with. Nothing passes through Evermend's own systems.</p>
+<h2>Permissions Google will ask for</h2>
+<table class="stack"><thead><tr><th>Permission</th><th>Why it is needed</th></tr></thead><tbody><tr><td>See and edit spreadsheets</td><td>To read and write your records in the workbook Evermend is installed in, and other sheets you choose as feeds or sites</td></tr><tr><td>Files this app creates in Drive</td><td>To store photos. It cannot open your other files</td></tr><tr><td>Connect to an outside service</td><td>For the features in the table above, and the licence check</td></tr><tr><td>Send email as you</td><td>For reminders, weekly summaries and fault notices</td></tr><tr><td>See your email address</td><td>To know who is signed in</td></tr><tr><td>Run when you are not present</td><td>For the hourly job: reminders, feeds and alerts</td></tr><tr><td>Show menus and windows in Google Sheets</td><td>To show the Evermend menu, sidebar and app window</td></tr></tbody></table>
+
+<h2>Keeping and deleting</h2>
+<p>Records stay until your company deletes them. Delete a row in the sheet to remove a record, and delete its photos from the Drive folder. Google keeps earlier versions of the sheet for a time.</p>
+<p>If you stop using the software, your records stay in your Google account. To remove Evermend's access, remove the add-on in Google Sheets, then in your Google account under <b>Security › Third-party apps with account access</b>.</p>
+<h2>When the maker has access</h2>
+<p>If your company gives Stuart Morris access for set-up, support or updates, he uses it only for that work and on your instructions. The licence agreement sets out the terms.</p>
+<h2>Questions and requests</h2>
+<p>To see, correct or delete information about you, ask your own company first, because it controls the records. For questions about the software, contact Stuart Morris at <a href="mailto:stumorris78@gmail.com">stumorris78@gmail.com</a>. You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+  <div><img src="assets/logo-dark.svg" alt="Evermend" width="168" height="18"><p>Continuous improvement in Google Sheets. Made in the United Kingdom by Stuart Morris, trading as Evermend.</p></div>
+  <div><h3>Product</h3><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="index.html#pricing">Pricing</a></div>
+  <div><h3>Help and legal</h3><a href="support.html">Support</a><a href="privacy.html">Privacy statement</a><a href="terms.html">Terms of service</a></div>
+  <p class="small">© 2026 Stuart Morris, trading as Evermend. Google Sheets and Google Workspace are trademarks of Google LLC.</p>
+</div></footer>
+</body>
+</html>
